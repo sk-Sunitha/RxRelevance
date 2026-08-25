@@ -1,0 +1,9 @@
+alert_id,drug_a,drug_b,severity_label,severity_score,patient_age,concurrent_days,prior_tolerated_long_term
+ALERT-AEE83AF7,clarithromycin,omeprazole,No Dose Adjustment,1,55,303,0
+ALERT-C2D1ECFB,warfarin,aspirin,Use With Caution,2,81,388,0
+ALERT-99C1CAA2,clarithromycin,digoxin,Use With Caution,2,59,260,0
+ALERT-D8F5F846,clarithromycin,digoxin,Use With Caution,2,46,187,0
+ALERT-29DF0983,clarithromycin,digoxin,Use With Caution,2,80,120,1
+ALERT-D034B45F,clarithromycin,simvastatin,Contraindicated,3,45,157,1
+ALERT-1360D9DD,clarithromycin,omeprazole,No Dose Adjustment,1,46,309,0
+ALERT-5A2510FF,clarithromycin,omeprazole,No Dose Adjustment,1,65,310,1

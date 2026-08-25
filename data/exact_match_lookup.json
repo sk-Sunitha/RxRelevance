@@ -1,0 +1,127 @@
+{
+  "clarithromycin + warfarin": [
+    {
+      "chunk_text": "verapamil, zileuton montelukast, moricizine, omeprazole, phenobarbital, phenytoin, cigarette smoking CYP3A4 alprazolam, amiodarone, amlodipine, amprenavir, aprepitant, atorvastatin, atazanavir, bicalutamide, cilostazol, cimetidine, ciprofloxacin, clarithromycin, conivaptan, cyclosporine, darunavir/ritonavir, diltiazem, erythromycin, fluconazole, fluoxetine, fluvoxamine, fosamprenavir, imatinib, indinavir, isoniazid, itraconazole, ketoconazole, lopinavir/ritonavir, nefazodone, nelfinavir, nilotinib, oral contraceptives, posaconazole, ranitidine, ranolazine, ritonavir, saquinavir, telithromycin, tipranavir, voriconazole, zileuton armodafinil, amprenavir, aprepitant, bosentan, carbamazepine,",
+      "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name.exact:%22WARFARIN%22",
+      "found_in_label_for": "warfarin"
+    },
+    {
+      "chunk_text": "Oral Anticoagulants: Warfarin Use With Caution Oral anticoagulants: Spontaneous reports in the postmarketing period suggest that concomitant administration of clarithromycin and oral anticoagulants may potentiate the effects of the oral anticoagulants. Prothrombin times should be carefully monitored while patients are receiving clarithromycin and oral anticoagulants simultaneously [see Warnings and Precautions ( 5.4 )] . Antiepileptics: Carbamazepine Use With Caution Carbamazepine: Concomitant administration of single doses of clarithromycin and carbamazepine has been shown to result in increased plasma concentrations of carbamazepine",
+      "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name.exact:%22CLARITHROMYCIN%22",
+      "found_in_label_for": "clarithromycin"
+    }
+  ],
+  "sertraline + warfarin": [
+    {
+      "chunk_text": "Table 3: Drugs that Can Increase the Risk of Bleeding Drug Class Specific Drugs Anticoagulants argatroban, dabigatran, bivalirudin, desirudin, heparin, lepirudin Antiplatelet Agents aspirin, cilostazol, clopidogrel, dipyridamole, prasugrel, ticlopidine Nonsteroidal Anti-Inflammatory Agents celecoxib, diclofenac, diflunisal, fenoprofen, ibuprofen, indomethacin, ketoprofen, ketorolac, mefenamic acid, naproxen, oxaprozin, piroxicam, sulindac Serotonin Reuptake Inhibitors citalopram, desvenlafaxine, duloxetine, escitalopram, fluoxetine, fluvoxamine, milnacipran, paroxetine, sertraline, venlafaxine, vilazodone 7.4 Antibiotics and Antifungals There have been reports of changes in INR in patients",
+      "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name.exact:%22WARFARIN%22",
+      "found_in_label_for": "warfarin"
+    },
+    {
+      "chunk_text": "7 DRUG INTERACTIONS Protein-bound drugs: Monitor for adverse reactions and reduce dosage of sertraline hydrochloride or other protein-bound drugs (e.g., warfarin) as warranted. ( 7.1 , 12.3 ) CYP2D6 substrates: Reduce dosage of drugs metabolized by CYP2D6. ( 7.1 , 12.3 ) 7.1 Clinically Significant Drug Interactions Table 5 includes clinically significant drug interactions with sertraline hydrochloride [See Clinical Pharmacology ( 12.3) ]. Table 5. Clinically Significant Drug Interactions with Sertraline Hydrochloride Monoamine Oxidase Inhibitors (MAOIs) Clinical Impact: The concomitant use of SSRIs including sertraline hydrochloride and MAOIs increases the risk of serotonin syndrome",
+      "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name.exact:%22SERTRALINE%22",
+      "found_in_label_for": "sertraline"
+    },
+    {
+      "chunk_text": "John's Wort. Drugs that Interfere with Hemostasis (antiplatelet agents and anticoagulants) Clinical Impact: The concurrent use of an antiplatelet agent or anticoagulant with sertraline hydrochloride may potentiate the risk of bleeding. Intervention: Inform patients of the increased risk of bleeding associated with the concomitant use of sertraline hydrochloride and antiplatelet agents and anticoagulants. For patients taking warfarin, carefully monitor the international normalized ratio [See Warnings and Precautions ( 5.3 )] . Examples: aspirin, clopidogrel, heparin, warfarin Drugs Highly Bound to Plasma Protein Clinical Impact: Sertraline hydrochloride is highly bound to plasma protein",
+      "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name.exact:%22SERTRALINE%22",
+      "found_in_label_for": "sertraline"
+    },
+    {
+      "chunk_text": "The concomitant use of sertraline hydrochloride with another drug that is highly bound to plasma protein may increase free concentrations of sertraline hydrochloride or other tightly-bound drugs in plasma [See Clinical Pharmacology ( 12.3 )]. Intervention: Monitor for adverse reactions and reduce dosage of sertraline hydrochloride or other protein-bound drugs as warranted. Examples: warfarin Drugs Metabolized by CYP2D6 Clinical Impact: Sertraline hydrochloride is a CYP2D6 inhibitor [See Clinical Pharmacology ( 12.3 )] . The concomitant use of sertraline hydrochloride with a CYP2D6 substrate may increase the exposure of the CYP2D6 substrate",
+      "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name.exact:%22SERTRALINE%22",
+      "found_in_label_for": "sertraline"
+    }
+  ],
+  "digoxin + simvastatin": [
+    {
+      "chunk_text": "7 DRUG INTERACTIONS See full prescribing information for details regarding concomitant use of simvastatin with other drugs or grapefruit juice that increase the risk of myopathy and rhabdomyolysis. ( 2.5 , 7.1 ) Coumarin Anticoagulants: Obtain INR before simvastatin initiation and monitor INR during simvastatin dosage initiation or adjustment. ( 7.2 ) Digoxin: During simvastatin initiation, monitor digoxin levels. ( 7.2 ) 7.1 Drug Interactions that Increase the Risk of Myopathy and Rhabdomyolysis with Simvastatin Simvastatin is a substrate of CYP3A4 and of the transport protein OATP1B1",
+      "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name.exact:%22SIMVASTATIN%22",
+      "found_in_label_for": "simvastatin"
+    },
+    {
+      "chunk_text": "There are postmarketing reports of clinically evident bleeding and/or increased INR in patients taking concomitant statins and warfarin. Intervention: In patients taking coumarin anticoagulants, obtain an INR before starting simvastatin and frequently enough after initiation, dose titration, or discontinuation to ensure that no significant alteration in INR occurs. Once the INR is stable, monitor INR at regularly recommended intervals. Digoxin Clinical Impact: Concomitant use of digoxin with simvastatin may result in elevated plasma digoxin concentrations [ see CLINICAL PHARMACOLOGY ( 12.3 ) ]. Intervention: Monitor digoxin levels in patients taking digoxin when simvastatin is initiated.",
+      "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name.exact:%22SIMVASTATIN%22",
+      "found_in_label_for": "simvastatin"
+    }
+  ],
+  "clarithromycin + simvastatin": [
+    {
+      "chunk_text": "Examples: Select azole anti-fungals (e.g., itraconazole, ketoconazole, posaconazole, and voriconazole), select macrolide antibiotics (e.g., erythromycin and clarithromycin), select HIV protease inhibitors (e.g., nelfinavir, ritonavir, and darunavir/ritonavir), select HCV protease inhibitors (e.g., boceprevir and telaprevir), cobicistat-containing products, and nefazodone. Cyclosporine, Danazol, or Gemfibrozil Clinical Impact: The risk of myopathy and rhabdomyolysis is increased with concomitant use of cyclosporine, danazol, or gemfibrozil with simvastatin. Gemfibrozil may cause myopathy when given alone",
+      "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name.exact:%22SIMVASTATIN%22",
+      "found_in_label_for": "simvastatin"
+    },
+    {
+      "chunk_text": "Gastroprokinetic Agents: Cisapride Contraindicated Cisapride: [See Contraindications ( 4.2 )] Lipid-lowering agents: Lomitapide Lovastatin Simvastatin Contraindicated Lomitapide, Lovastatin, Simvastatin: Clarithromycin may increase the exposure of these drugs by inhibition of CYP3A metabolism, thereby increasing the risk of toxicities from these drugs [see Contraindications ( 4.5 ) and Warnings and Precautions ( 5.4 )] Atorvastatin, Pravastatin, Fluvastatin: [See Warnings and Precautions ( 5.4 )] Atorvastatin Pravastatin Use With Caution Fluvastatin No Dose Adjustment Hypoglycemic Agents: Nateglinide Pioglitazone Repaglinide Rosiglitazone Use With Caution Nateglinide, Pioglitazone,",
+      "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name.exact:%22CLARITHROMYCIN%22",
+      "found_in_label_for": "clarithromycin"
+    }
+  ],
+  "simvastatin + warfarin": [
+    {
+      "chunk_text": "There are postmarketing reports of clinically evident bleeding and/or increased INR in patients taking concomitant statins and warfarin. Intervention: In patients taking coumarin anticoagulants, obtain an INR before starting simvastatin and frequently enough after initiation, dose titration, or discontinuation to ensure that no significant alteration in INR occurs. Once the INR is stable, monitor INR at regularly recommended intervals. Digoxin Clinical Impact: Concomitant use of digoxin with simvastatin may result in elevated plasma digoxin concentrations [ see CLINICAL PHARMACOLOGY ( 12.3 ) ]. Intervention: Monitor digoxin levels in patients taking digoxin when simvastatin is initiated.",
+      "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name.exact:%22SIMVASTATIN%22",
+      "found_in_label_for": "simvastatin"
+    }
+  ],
+  "clarithromycin + digoxin": [
+    {
+      "chunk_text": "Digoxin Use With Caution Digoxin: Digoxin is a substrate for P-glycoprotein (Pgp) and clarithromycin is known to inhibit Pgp. When clarithromycin and digoxin are co\u2011administered, inhibition of Pgp by clarithromycin may lead to increased exposure of digoxin. Elevated digoxin serum concentrations in patients receiving clarithromycin and digoxin concomitantly have been reported in postmarketing surveillance. Some patients have shown clinical signs consistent with digoxin toxicity, including potentially fatal arrhythmias. Monitoring of serum digoxin concentrations should be considered, especially for patients with digoxin concentrations in the upper therapeutic range",
+      "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name.exact:%22CLARITHROMYCIN%22",
+      "found_in_label_for": "clarithromycin"
+    },
+    {
+      "chunk_text": "Reduce digoxin concentrations by decreasing dose by approximately 30-50% or by modifying the dosing frequency and continue monitoring. Captopril 58% 39% Clarithromycin NA 70% Dronedarone NA 150% Gentamicin 129-212% NA Erythromycin 100% NA Itraconazole 80% NA Lapatinib NA 180% Propafenone NA 60-270% Quinidine 100% NA Ranolazine 50% NA Ritonavir NA 86% Telaprevir 50% 85% Tetracycline 100% NA Verapamil 50-75% NA Digoxin concentrations increased less than 50% Atorvastatin 22% 15% Carvedilol 16% 14% Measure serum digoxin concentrations before initiating concomitant drugs",
+      "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name.exact:%22DIGOXIN%22",
+      "found_in_label_for": "digoxin"
+    }
+  ],
+  "lisinopril + spironolactone": [
+    {
+      "chunk_text": "The possibility of hypotensive effects with lisinopril can be minimized by either decreasing or discontinuing the diuretic or increasing the salt intake prior to initiation of treatment with lisinopril. If this is not possible, reduce the starting dose of lisinopril tablets [see DOSAGE AND ADMINISTRATION ( 2.2 ) and WARNINGS AND PRECAUTIONS ( 5.4 )] . Lisinopril attenuates potassium loss caused by thiazide-type diuretics. Potassium-sparing diuretics (spironolactone, amiloride, triamterene, and others) can increase the risk of hyperkalemia. Therefore, if concomitant use of such agents is indicated, monitor the patient's serum potassium frequently",
+      "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name.exact:%22LISINOPRIL%22",
+      "found_in_label_for": "lisinopril"
+    }
+  ],
+  "digoxin + spironolactone": [
+    {
+      "chunk_text": "7 DRUG INTERACTIONS Agents increasing serum potassium: Concomitant administration can lead to hyperkalemia ( 5.1 , 7.1 ). Lithium: Increased risk of lithium toxicity ( 7.2 ). NSAIDs: May reduce the diuretic, natriuretic and antihypertensive effect of spironolactone ( 7.3 ). Digoxin: spironolactone can interfere with radioimmunologic assays of digoxin exposure ( 7.4) . Cholestyramine: Hyperkalemic metabolic acidosis has been reported with concomitant use ( 7.5 ). Acetylsalicylic Acid (ASA): ASA may reduce the efficacy of spironolactone ( 7.6 ) Abiraterone: May increase prostate-specific antigen (PSA) levels ( 7.7 )",
+      "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name.exact:%22SPIRONOLACTONE%22",
+      "found_in_label_for": "spironolactone"
+    },
+    {
+      "chunk_text": "Therefore, when spironolactone and NSAIDs are used concomitantly, monitor closely to determine if the desired effect of the diuretic is obtained [see Clinical Pharmacology (12.3) ] . 7.4 Digoxin Spironolactone and its metabolites interfere with radioimmunoassays for digoxin and increase the apparent exposure to digoxin. It is unknown to what extent, if any, spironolactone may increase actual digoxin exposure. In patients taking concomitant digoxin, use an assay that does not interact with spironolactone. 7.5 Cholestyramine Hyperkalemic metabolic acidosis has been reported in patients given spironolactone concurrently with cholestyramine",
+      "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name.exact:%22SPIRONOLACTONE%22",
+      "found_in_label_for": "spironolactone"
+    },
+    {
+      "chunk_text": "Conivaptan 33% 43% Diltiazem 20% NA Indomethacin 40% NA Mirabegron 29% 27% Nefazodone 27% 15% Nifedipine 45% NA Propantheline 24% 24% Quinine NA 33% Rabeprazole 29% 19% Saquinavir 27% 49% Spironolactone 25% NA Telmisartan 20 to 49% NA Tricagrelor 31% 28% Tolvaptan 30% 20% Trimethoprim 22 to 28% NA Digoxin concentrations increased, but magnitude is unclear Alprazolam, azithromycin, cyclosporine, diclofenac, diphenoxylate, epoprostenol, esomeprazole, ibuprofen, ketoconazole, lansoprazole, metformin, omeprazole Measure serum digoxin concentrations before initiating concomitant drugs. Continue monitoring and reduce digoxin dose as necessary",
+      "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name.exact:%22DIGOXIN%22",
+      "found_in_label_for": "digoxin"
+    },
+    {
+      "chunk_text": "Some assays are more subject to these failings than others. Several LC/MS/MS methods are available that may provide less susceptibility to DLIS interference. DLIS are present in up to half of all neonates and in varying percentages of pregnant women, patients with hypertrophic cardiomyopathy, patients with renal or hepatic dysfunction, and other patients who are volume-expanded for any reason. The measured levels of DLIS (as digoxin equivalents) are usually low (0.2-0.4 ng/mL), but sometimes they reach levels that would be considered therapeutic or even toxic. In some assays, spironolactone, canrenone, and potassium canrenoate may be falsely detected as digoxin, at levels up to 0.5 ng/mL",
+      "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name.exact:%22DIGOXIN%22",
+      "found_in_label_for": "digoxin"
+    },
+    {
+      "chunk_text": "Some traditional Chinese and Ayurvedic medicine substances like Chan Su, Siberian Ginseng, Asian Ginseng, Ashwagandha or Dashen can cause similar interference. Spironolactone and DLIS are much more extensively protein-bound than digoxin. As a result, assays of free digoxin levels in protein-free ultrafiltrate (which tend to be about 25% less than total levels, consistent with the usual extent of protein binding) are less affected by spironolactone or DLIS. It should be noted that ultrafiltration does not solve all interference problems with alternative medicines",
+      "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name.exact:%22DIGOXIN%22",
+      "found_in_label_for": "digoxin"
+    }
+  ],
+  "digoxin + sertraline": [
+    {
+      "chunk_text": "7.2 Drugs Having No Clinically Important Interactions with Sertraline Hydrochloride Based on pharmacokinetic studies, no dosage adjustment of sertraline hydrochloride is necessary when used in combination with cimetidine. Additionally, no dosage adjustment is required for diazepam, lithium, atenolol, tolbutamide, digoxin, and drugs metabolized by CYP3A4, when sertraline hydrochloride is administered concomitantly [ See Clinical Pharmacology ( 12.3 ) ]. 7.3 False-Positive Screening Tests for Benzodiazepines False-positive urine immunoassay screening tests for benzodiazepines have been reported in patients taking sertraline hydrochloride",
+      "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name.exact:%22SERTRALINE%22",
+      "found_in_label_for": "sertraline"
+    }
+  ],
+  "digoxin + metformin": [
+    {
+      "chunk_text": "Conivaptan 33% 43% Diltiazem 20% NA Indomethacin 40% NA Mirabegron 29% 27% Nefazodone 27% 15% Nifedipine 45% NA Propantheline 24% 24% Quinine NA 33% Rabeprazole 29% 19% Saquinavir 27% 49% Spironolactone 25% NA Telmisartan 20 to 49% NA Tricagrelor 31% 28% Tolvaptan 30% 20% Trimethoprim 22 to 28% NA Digoxin concentrations increased, but magnitude is unclear Alprazolam, azithromycin, cyclosporine, diclofenac, diphenoxylate, epoprostenol, esomeprazole, ibuprofen, ketoconazole, lansoprazole, metformin, omeprazole Measure serum digoxin concentrations before initiating concomitant drugs. Continue monitoring and reduce digoxin dose as necessary",
+      "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name.exact:%22DIGOXIN%22",
+      "found_in_label_for": "digoxin"
+    }
+  ]
+}
